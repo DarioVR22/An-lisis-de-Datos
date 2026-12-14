@@ -1,0 +1,1 @@
+[{"id": 1, "total": 120.5, "cliente": {"nombre": "Ana", "vip": true}, "envio": {"ciudad": "Madrid", "coste": 4.5}}, {"id": 2, "total": 80.0, "cliente": {"nombre": "Luis", "vip": false}, "envio": {"ciudad": "Sevilla", "coste": 6.0}}, {"id": 3, "total": 45.9, "cliente": {"nombre": "Marta", "vip": false}, "envio": {"ciudad": "Bilbao", "coste": 5.0}}]
